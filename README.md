@@ -1,0 +1,2 @@
+# How-a-WhatsApp-Marketing-Service-Provider-Boosts-Your-Reachs
+There are 5 key steps to using the WhatsApp Business API: choose a provider, get approval, design templates, deploy and analyse. To comply with Meta, message only opted-in people. Sendgun makes marketing easy to deploy. Request a demo to test efficiency and get support.Contact: Phone:1800 8898 103Email: sales@sendgun.in Website: https://sendgun.in/
